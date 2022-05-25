@@ -1,18 +1,18 @@
-* [Home](https://github.com/codestates/Dog-Gain/wiki)
+* [Home](https://github.com/codestates/JoopJoop/wiki)
 
 * Team 
-  + [Worklog](https://github.com/codestates/Dog-Gain/wiki/Worklog)
-  + [Team Rule](https://github.com/codestates/Dog-Gain/wiki/Team-Rule)
+  + [Worklog](https://github.com/codestates/JoopJoop/wiki/Worklog)
+  + [Team Rule](https://github.com/codestates/JoopJoop/wiki/Team-Rule)
 
 * Plan
-  + [Requirements](https://github.com/codestates/DogGain/wiki/Requirements)
-  + [WireFrame](https://github.com/codestates/DogGain/wiki/WireFrame)
-  + [DB schema](https://github.com/codestates/DogGain/wiki/DB-schema)
-  + [API](https://github.com/codestates/DogGain/wiki/API)
-  + [Final-App-View](https://github.com/codestates/DogGain/wiki/Final-App-View)
+  + [Requirements](https://github.com/codestates/JoopJoop/wiki/Requirements)
+  + [WireFrame](https://github.com/codestates/JoopJoop/wiki/WireFrame)
+  + [DB schema](https://github.com/codestates/JoopJoop/wiki/DB-schema)
+  + [API](https://github.com/codestates/JoopJoop/wiki/API)
+  + [Final-App-View](https://github.com/codestates/JoopJoop/wiki/Final-App-View)
 
 * Tech
-  + [Stack](https://github.com/codestates/DogGain/wiki/Stack)
-  + [Reference](https://github.com/codestates/DogGain/wiki/Reference#references)
+  + [Stack](https://github.com/codestates/JoopJoop/wiki/Stack)
+  + [Reference](https://github.com/codestates/JoopJoop/wiki/Reference#references)
 
-* [Architecture](https://github.com/codestates/DogGain/wiki/Architecture)
+* [Architecture](https://github.com/codestates/JoopJoop/wiki/Architecture)
