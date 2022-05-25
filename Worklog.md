@@ -7,8 +7,8 @@
 <summary>이정윤</summary>
 <ul>
 <li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : Front-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Axios, CSS</li>
+  <li>Position : </li>
+  <li>Stack : </li>
 
 </ul>
 </details>
@@ -18,8 +18,8 @@
 <ul>
 <li>
 <a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : Front-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks, Axios, Figma, CSS</li>
+  <li>Position : </li>
+  <li>Stack : </li>
 
 </ul>
 </details>
@@ -28,8 +28,8 @@
 <summary>배현우</summary>
 <ul>
 <li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : Back-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks</li>
+  <li>Position : </li>
+  <li>Stack : </li>
 </ul>
 </details>
 <br>
@@ -38,8 +38,8 @@
 <ul>
   <li><a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a> 
  </li>
-  <li>Position : Back-End</li>
-  <li>Stack : NODE js, EXPRESS, MYSQL, Sequelize, React-Hooks</li>
+  <li>Position : </li>
+  <li>Stack : </li>
   </details>
 
 </div>
