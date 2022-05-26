@@ -1,1 +1,1 @@
-추가 예정
+[API](https://app.gitbook.com/o/EArsHWjDJ3yIQF9WoAq8/s/f61AslsZWCpqxFgB8y3V/joopjoop/joop-api-ver-1.0)
