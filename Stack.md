@@ -18,6 +18,7 @@
 - MongoDB
 - OAuth 2.0
 - Gitbook
+- Multer
 
 # Deploy
 - CodePipeline
