@@ -7,7 +7,6 @@
 
 
 # BackEnd
-- Cheerio
 - Express.js
 - JWT
 - Node.js
