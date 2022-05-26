@@ -8,13 +8,22 @@
 
 # BackEnd
 - Cheerio
-- Expressjs
+- Express.js
 - JWT
-- Nodejs 
+- Node.js
+- Sequelize
+- MySQL
+- Atlas
+- Mongoose
+- MongoDB
+- OAuth 2.0
+- Gitbook
 
 # Deploy
 - CodePipeline
 - EC2
 - Route 53
 - S3
-      
+- CloudFront
+- ELB
+- ACM
