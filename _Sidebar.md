@@ -14,5 +14,3 @@
 * Tech
   + [Stack](https://github.com/codestates/JoopJoop/wiki/Stack)
   + [Reference](https://github.com/codestates/JoopJoop/wiki/Reference#references)
-
-* [Architecture](https://github.com/codestates/JoopJoop/wiki/Architecture)
