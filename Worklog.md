@@ -7,7 +7,7 @@
 <summary>이정윤</summary>
 <ul>
 <li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : </li>
+  <li>Position : Back-End </li>
   <li>Stack : </li>
 
 </ul>
@@ -18,7 +18,7 @@
 <ul>
 <li>
 <a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : </li>
+  <li>Position : Back-End </li>
   <li>Stack : </li>
 
 </ul>
@@ -28,7 +28,7 @@
 <summary>배현우</summary>
 <ul>
 <li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : </li>
+  <li>Position : Front-End </li>
   <li>Stack : </li>
 </ul>
 </details>
