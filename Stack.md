@@ -1,9 +1,15 @@
 # FrontEnd
 - Javascript
-- React
+- styled component
+- React 
+- React Calendar
+- React-Router
+- React Router Dom
+- Redux
 - Axios
-- HTML 
-- CSS
+- kakao map api
+- greensock
+- Canvas
 
 
 # BackEnd
