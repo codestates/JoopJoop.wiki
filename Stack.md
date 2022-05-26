@@ -1,27 +1,34 @@
-# FrontEnd
+# Common
+
 - Javascript
+- Axios
+- Socket.io
+- Git
+- NodeMailer
+
+# FrontEnd
+
 - styled component
 - React 
 - React Calendar
 - React-Router
 - React Router Dom
 - Redux
-- Axios
 - kakao map api
 - greensock
 - Canvas
 
 
-# BackEnd
+# BackEn
+- Node.js
 - Express.js
 - JWT
-- Node.js
+- OAuth 2.0
 - Sequelize
 - MySQL
 - Atlas
 - Mongoose
 - MongoDB
-- OAuth 2.0
 - Gitbook
 - Multer
 
@@ -30,6 +37,7 @@
 - EC2
 - Route 53
 - S3
+- RDS
 - CloudFront
 - ELB
 - ACM
