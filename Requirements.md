@@ -1,3 +1,5 @@
+[중요도](https://urclass.codestates.com/ef0cd096-1c95-450f-8415-cc468290eb15?playlist=892)
+
 # 🎬 **Bare minimum requirements**
 
 ---
