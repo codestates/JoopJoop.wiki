@@ -1,8 +1,9 @@
 <h1> 어떤 일을 하였나요?  </h1>
 토글을 클릭해주세요! 
 <br>
-[칸반보드](https://github.com/codestates/JoopJoop/projects/2)
 <br>
+
+[Dev-log & Err-Handling Kanbanboard](https://github.com/codestates/JoopJoop/projects/2)
 
 <summary>이정윤</summary>
 <ul>
