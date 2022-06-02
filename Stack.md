@@ -1,6 +1,5 @@
 # Architecture
-![JoopJoop](https://user-images.githubusercontent.com/96028495/170418221-72c8d349-02fd-4e44-af8b-b409cea5880e.png)
-
+추후 추가 예정
 
 # Common
 
