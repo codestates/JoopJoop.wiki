@@ -1,7 +1,7 @@
 <h1> 어떤 일을 하였나요?  </h1>
 토글을 클릭해주세요! 
 <br>
-<br>
+[칸반보드](https://github.com/codestates/JoopJoop/projects/2)
 <br>
 
 <summary>이정윤</summary>
