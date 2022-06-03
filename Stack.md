@@ -27,8 +27,6 @@
 - Express.js
 - JWT
 - OAuth 2.0
-- Sequelize
-- MySQL
 - Atlas
 - Mongoose
 - MongoDB
