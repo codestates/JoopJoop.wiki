@@ -6,7 +6,7 @@
 
 * Plan
   + [Requirements](https://github.com/codestates/JoopJoop/wiki/Requirements)
-  + [WireFrame](https://github.com/codestates/JoopJoop/wiki/WireFrame)
+  + [Prototype](https://github.com/codestates/JoopJoop/wiki/Prototype)
   + [DB schema](https://github.com/codestates/JoopJoop/wiki/DB-schema)
   + [API](https://github.com/codestates/JoopJoop/wiki/API)
   + [Final-App-View](https://github.com/codestates/JoopJoop/wiki/Final-App-View)
