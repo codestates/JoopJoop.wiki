@@ -20,7 +20,7 @@
 |13:30|meeting|오전 이슈 확인, 진행사항 확인(Optional)|
 |14:00|develop||
 |17:30|devlog|개인적으로 필요한 issue card 작성|
-|18:00|code review|devlog 기반 공유|
+|18:00|code review|devlog 기반 공유, Meeting-log 작성|
 |18:30|dinner||
 |20:00|develop||
 
