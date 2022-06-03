@@ -1,3 +1,3 @@
 [API](https://joopjoop.gitbook.io/joopjoop2.2/)
 
-![image](https://user-images.githubusercontent.com/69231817/171796855-96e19596-c8e3-4f74-9c3d-192c4fe9af21.png)
+![image](https://user-images.githubusercontent.com/69231817/171797614-0a0340b6-d4ba-45d7-bf35-02ec45af773d.png)
