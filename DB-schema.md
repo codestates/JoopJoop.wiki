@@ -1,7 +1,7 @@
 # MongoDB
 ## Models
 ```shell
-collection : users
+collection : user
 document 구조 :
 {
     "_id": < ObjectId > ,
@@ -20,6 +20,8 @@ document 구조 :
 {
     "_id": < ObjectId > ,
     "gathering_id": < String >,
+    "gathering_creator_nickname": < String >,
+    "gathering_creator_profile_img": < String >,
     "gathering_title": < String >,
     "gathering_date": < Date >,
     "gathering_location": < String >,
@@ -27,7 +29,8 @@ document 구조 :
     "gathering_latitude" : < String >,
     "gathering_createdAt": < Date > ,
     "gathering_updatedAt": < Date > ,
-    "user_id": < Array >, # user_id 참조
+    "user_nickname": < Array >, # user_nickname 참조
+    "user_profile_img": < Array >, # user_profile_img 참조
     "gathering_comment_id": < Array >, #gathering_comment_id 참조
 }
 
@@ -40,13 +43,16 @@ document 구조 :
     "gathering_comment_image": < String > ,
     "gathering_comment_createdAt": < Date > ,
     "gathering_comment_updatedAt": < Date > ,
-    "user_id": < String >, # user_id 참조
+    "user_nickname": < String >, # user_nickname 참조
+    "user_profile_img": < String >, # user_profile_img 참조
 }
 
 collection : post
 document 구조 : 
 {
     "_id": < ObjectId > ,
+    "post_creator_nickname": < String >,
+    "post_creator_profile_img": < String >,
     "post_title": < String > ,
     "post_message": < String > ,
     "post_image": < String >,
@@ -63,7 +69,8 @@ document 구조 :
     "post_comment_image": < String > ,
     "post_comment_createdAt": < Date > ,
     "post_comment_updatedAt": < Date > ,
-    "user_id": < String >, # user_id 참조
+    "user_nickname": < String >, # user_nickname 참조
+    "user_profile_img": < String >, # user_profile_img 참조
 }
 
 collection : gathering_chat
@@ -73,6 +80,7 @@ document 구조 :
     "gathering_chat_content": < Array > ,
     "post_comment_createdAt": < Date > ,
     "post_comment_updatedAt": < Date > ,
-    "user_id": < Array >, # user_id 참조
+    "user_nickname": < String >, # user_nickname 참조
+    "user_profile_img": < String >, # user_profile_img 참조
 }
 ```
