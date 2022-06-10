@@ -3,7 +3,7 @@
 <br>
 <br>
 
-[Dev-log & Err-Handling Kanban Board](https://github.com/codestates/JoopJoop/projects/2)
+[Dev-log & KPT * Meeting-log](https://github.com/codestates/JoopJoop/projects/2)
 
 <summary>이정윤</summary>
 <ul>
