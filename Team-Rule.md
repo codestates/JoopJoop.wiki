@@ -130,7 +130,7 @@ Prettier
   "tabWidth": 2,
   "endOfLine": "lf",
   "arrowParens": "avoid",
-  "singleQuote": true,
+  "singleQuote": false,
   "semi": true,
   "trailingComma": "all",
   "printWidth": 80
