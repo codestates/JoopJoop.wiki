@@ -92,22 +92,15 @@
 
 ## 📄 Workflow
 
-![](https://www.notion.so/Team-Rule-cb6d7044c4e044a88ce09ab6730f2820#597ce56b97d64e7cbbdd9559d46f724c)
-
-### 👤Leader
-
-1. 초기 레포지토리를 받아 local에 클론
-2. main 브랜치에서 초기 세팅
-3. 그대로 dev 브랜치 생성
-4. dev에 푸시 후 main에 merge
-
 ### 👥 Member
 
-1. fork 후 로컬에 clone
-2. dev 브랜치를 기반으로 feature 브랜치 생성
-3. feature 브랜치에서 완성되면 해당 브랜치로 푸시
-4. P/R을 upstream dev에 요청
-5. (업데이트가 있을 때) upstream으로부터 자신의 레포에 fetch하여 최신화된 정보 동기화
+1. mainstream 레포에서 fork해서 gitId/JoopJoop 레포 생성 
+2. 포크해온 gitId/JoopJoop 레포를 로컬에 clone
+3. dev 브랜치를 기반으로 feature 브랜치 생성
+4. feature 브랜치에서 코드 작성 전 mainstream dev 브랜치에 업데이트(merge)된 PR 있는지 확인, 있다면 pull 당겨오기
+5. feature 브랜치에서 코드작성 완료 후 로컬 feature 브랜치로 푸시
+6. 로컬 feature 브랜치에서 upstream dev으로 PR 요청
+7. (업데이트가 있을 때) mainstream 레포로부터 자신의 레포에 Fetch upstream하여 최신화된 정보 동기화
 
 ## 브랜치 이름 형식
 |종류|사용패턴|특징|
