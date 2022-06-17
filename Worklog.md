@@ -5,6 +5,22 @@
 
 [Dev-log & KPT & Meeting-log](https://github.com/codestates/JoopJoop/projects/2)
 
+<summary>김민성</summary>
+<ul>
+<li><a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position : Front-End </li>
+  <li>Stack : </li>
+</ul>
+<br>
+
+<summary>배현우</summary>
+<ul>
+<li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
+  <li>Position : Front-End </li>
+  <li>Stack : </li>
+</ul>
+<br>
+
 <summary>이정윤</summary>
 <ul>
 <li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
@@ -12,6 +28,7 @@
   <li>Stack : </li>
 </ul>
 <br>
+
 <summary>박민혁</summary>
 <ul>
 <li>
@@ -20,18 +37,3 @@
   <li>Stack : </li>
 </ul>
 <br>
-<summary>배현우</summary>
-<ul>
-<li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position : Front-End </li>
-  <li>Stack : </li>
-</ul>
-<br>
-<summary>김민성</summary>
-<ul>
-  <li><a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a> 
- </li>
-  <li>Position : Front-End </li>
-  <li>Stack : </li>
-</div>
-
