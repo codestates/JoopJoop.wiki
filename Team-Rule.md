@@ -97,10 +97,10 @@
 1. mainstream 레포에서 fork해서 gitId/JoopJoop 레포 생성 
 2. 포크해온 gitId/JoopJoop 레포를 로컬에 clone
 3. dev 브랜치를 기반으로 feature 브랜치 생성
-4. feature 브랜치에서 코드 작성 전 mainstream dev 브랜치에 업데이트(merge)된 PR 있는지 확인, 있다면 pull 당겨오기
+4. feature 브랜치에서 코드 작성 전 mainstream dev 브랜치에 업데이트(merge)된 PR 있는지 확인, 있다면 Fetch upstream 후 pull 당겨오기
 5. feature 브랜치에서 코드작성 완료 후 로컬 feature 브랜치로 푸시
 6. 로컬 feature 브랜치에서 upstream dev으로 PR 요청
-7. (업데이트가 있을 때) mainstream 레포로부터 자신의 레포에 Fetch upstream하여 최신화된 정보 동기화
+7. (업데이트가 있을 때) mainstream 레포 dev 브랜치로부터 자신의 레포 dev브랜치에 Fetch upstream하여 최신화된 정보 동기화
 
 ## 브랜치 이름 형식
 |종류|사용패턴|특징|
