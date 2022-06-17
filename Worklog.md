@@ -6,6 +6,7 @@
 [Dev-log & KPT & Meeting-log](https://github.com/codestates/JoopJoop/projects/2)
 
 <summary>김민성</summary>
+
 <ul>
 <li><a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End </li>
@@ -14,6 +15,7 @@
 <br>
 
 <summary>배현우</summary>
+
 <ul>
 <li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End </li>
@@ -22,14 +24,16 @@
 <br>
 
 <summary>이정윤</summary>
+
 <ul>
 <li><a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Back-End </li>
-  <li>Stack : </li>
+  <li>Stack : Node Js, Express, Mongo Db, MongoDB Atlas, Mongoose, Node Mailer, Crypto-Js, Bcrypt, JWT, AWS( S3, EC2, ACM, CloudFront, ELB ) </li>
 </ul>
 <br>
 
 <summary>박민혁</summary>
+
 <ul>
 <li>
 <a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a></li>
