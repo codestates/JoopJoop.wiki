@@ -27,6 +27,7 @@
 - Express.js
 - JWT
 - OAuth 2.0
+- passport.js
 - Atlas
 - Mongoose
 - MongoDB
