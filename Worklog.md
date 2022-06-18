@@ -38,6 +38,6 @@
 <li>
 <a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Back-End </li>
-  <li>Stack : </li>
+  <li>Stack : Node.js, Express, Mongo DB, MongoDB Atlas, Mongoose, Multer, JWT, Google OAuth, Passport, AWS(S3, EC2, ACM, CloudFront, ELB)</li>
 </ul>
 <br>
