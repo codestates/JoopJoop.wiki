@@ -1,7 +1,4 @@
-<h1> 어떤 일을 하였나요?  </h1>
-토글을 클릭해주세요! 
-<br>
-<br>
+
 
 [Dev-log & KPT & Meeting-log](https://github.com/codestates/JoopJoop/projects/2)
 
