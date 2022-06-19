@@ -17,6 +17,6 @@
 |MongoDB||
 |Atlas||
 |CloudFront|https://aws.amazon.com/ko/cloudfront/|
-|ELB||
+|ELB|https://aws.amazon.com/ko/elasticloadbalancing/|
 |ACM||
 
