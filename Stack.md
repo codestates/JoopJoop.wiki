@@ -11,15 +11,13 @@
 
 # FrontEnd
 
-- styled component
-- React 
-- React Calendar
+- React
 - React-Router
-- React Router Dom
+- React-Router-Dom
+- Tailwind CSS
 - Redux
 - kakao map api
 - greensock
-- Canvas
 
 
 # BackEnd
