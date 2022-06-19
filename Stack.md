@@ -21,7 +21,7 @@
 - JWT
 - Google OAuth 2.0
 - Kakao OAuth 2.0
-- passport.js
+- Passport.js
 - Atlas
 - Mongoose
 - MongoDB
