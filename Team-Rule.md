@@ -130,17 +130,3 @@ Prettier
   "printWidth": 80
 }
 ```
-
-# 📂 File Structure
-  
- MVC 패턴을 사용해서 구현 후 수정 예정
-
-```zsh
-
-├── controllers
-|   ├── deal.js
-|   └── user.js
-├── models
-|   ├── deal.js
-|   └── user.js
-```
