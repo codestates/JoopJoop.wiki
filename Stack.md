@@ -17,7 +17,6 @@
 - Tailwind CSS
 - Redux
 - kakao map api
-- greensock
 
 
 # BackEnd
