@@ -12,5 +12,11 @@
 |Passport.js|https://www.passportjs.org/packages/|
 |Multer|https://www.npmjs.com/package/multer|
 |Nodemailer|https://nodemailer.com/about/|
-
+|Mongoose||
+|MongoDB||
+|Atlas||
+|Route53||
+|CloudFront||
+|ELB||
+|ACM||
 
