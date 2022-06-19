@@ -19,7 +19,7 @@
 <ul>
 <li><a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End </li>
-  <li>Stack : </li>
+  <li>Stack : React, TailwindCSS </li>
 </ul>
 <br>
 
