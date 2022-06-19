@@ -115,6 +115,7 @@
 # Module versions
 - Node v16.15.0
 - NPM 8.5.5
+- Mongoose @6.2.8
 
 # 💻 Code Style
 
