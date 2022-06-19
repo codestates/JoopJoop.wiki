@@ -1,4 +1,8 @@
+## 활동 내역
+
 [Dev-log & KPT & Meeting-log & Err-Handling](https://github.com/codestates/JoopJoop/projects/2)
+
+## 팀원 소개
 
 <summary>김민성</summary>
 
