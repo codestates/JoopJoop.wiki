@@ -36,7 +36,6 @@
 - EC2
 - Route 53
 - S3
-- RDS
 - CloudFront
 - ELB
 - ACM
