@@ -23,7 +23,8 @@
 - Node.js
 - Express.js
 - JWT
-- OAuth 2.0
+- Google OAuth 2.0
+- Kakao OAuth 2.0
 - passport.js
 - Atlas
 - Mongoose
