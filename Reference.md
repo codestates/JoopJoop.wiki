@@ -16,7 +16,7 @@
 |Mongoose|https://mongoosejs.com/|
 |MongoDB||
 |Atlas||
-|CloudFront||
+|CloudFront|https://aws.amazon.com/ko/cloudfront/|
 |ELB||
 |ACM||
 
