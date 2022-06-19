@@ -15,7 +15,7 @@
 |Nodemailer|https://nodemailer.com/about/|
 |Mongoose|https://mongoosejs.com/|
 |MongoDB|https://www.mongodb.com/|
-|Atlas||
+|Atlas|https://www.mongodb.com/ko-kr/atlas/database|
 |CloudFront|https://aws.amazon.com/ko/cloudfront/|
 |ELB|https://aws.amazon.com/ko/elasticloadbalancing/|
 |ACM|https://docs.aws.amazon.com/ko_kr/acm/latest/userguide/acm-overview.html|
