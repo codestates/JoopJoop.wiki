@@ -1,6 +1,4 @@
-
-
-[Dev-log & KPT & Meeting-log](https://github.com/codestates/JoopJoop/projects/2)
+[Dev-log & KPT & Meeting-log & Err-Handling](https://github.com/codestates/JoopJoop/projects/2)
 
 <summary>김민성</summary>
 
