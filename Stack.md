@@ -4,20 +4,16 @@
 # Common
 
 - Javascript
-- Axios
-- Socket.io
 - Git
-- NodeMailer
 
 # FrontEnd
-
+- Axios
 - React
 - React-Router
 - React-Router-Dom
 - Tailwind CSS
 - Redux
 - kakao map api
-
 
 # BackEnd
 - Node.js
@@ -31,6 +27,7 @@
 - MongoDB
 - Gitbook
 - Multer
+- NodeMailer
 
 # Deploy
 - EC2
