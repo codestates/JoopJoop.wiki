@@ -10,7 +10,7 @@
 <ul>
 <li><a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a></li>
   <li>Position : Front-End </li>
-  <li>Stack : </li>
+  <li>Stack : React, Tailwind CSS, Redux, Figma</li>
 </ul>
 <br>
 
