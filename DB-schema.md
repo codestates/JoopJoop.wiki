@@ -15,7 +15,7 @@ document 구조 :
     "user_desc": < String >,
     "isAdmin": < Boolean >,
     "posts": < Array > # posts id 참조
-    "gatherings": < Array > # gathering_id 참조
+    "gatherings": < Array > # gathering_id 참조 // title, place, date, time
 }
 
 collection : gathering
