@@ -1,4 +1,4 @@
-## 캐러셀(Carousel)
+## 캐러셀 (Carousel)
 
 
 ## 일반 회원가입
