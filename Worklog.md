@@ -11,7 +11,7 @@
 <summary>배현우</summary>
 <a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a>
 <br>📈  Position : Front-End
-<br>🔑  Stack : JavaScript, CSS, React, Redux , Tailwind CSS, Node Mailer, Multer
+<br>🔑  Stack : JavaScript, CSS, React, Redux , Tailwind CSS, React-Hook-Form
 <br><br>
 <summary>이정윤</summary>
 <a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a>
