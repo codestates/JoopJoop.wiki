@@ -6,12 +6,12 @@
 <summary>김민성</summary>
 <a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a>
   <br>📈  Position : Front-End
-  <br>🔑  Stack : React, Redux, Tailwind CSS, Figma
+  <br>🔑  Stack : JavaScript, React, Redux, Tailwind CSS, Figma
 <br><br>
 <summary>배현우</summary>
 <a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a>
 <br>📈  Position : Front-End
-<br>🔑  Stack : React, Redux , Tailwind CSS, Node Mailer, Multer
+<br>🔑  Stack : JavaScript, React, Redux , Tailwind CSS, Node Mailer, Multer
 <br><br>
 <summary>이정윤</summary>
 <a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a>
