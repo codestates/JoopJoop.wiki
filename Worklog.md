@@ -6,7 +6,7 @@
 <summary>김민성</summary>
 <a href=https://github.com/meanjeful><img src=https://img.shields.io/badge/Github-meanjeful-181717?style=for-the-badge&logo=GitHub/></a>
   <br>📈  Position : Front-End
-  <br>🔑  Stack : React, Tailwind CSS, Redux, Figma
+  <br>🔑  Stack : React, Redux, Tailwind CSS, Figma
 <br><br>
 <summary>배현우</summary>
 <a href=https://github.com/woobaeh><img src=https://img.shields.io/badge/Github-woobaeh-181717?style=for-the-badge&logo=GitHub/></a>
