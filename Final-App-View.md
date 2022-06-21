@@ -2,7 +2,7 @@
 ![캐러셀](https://user-images.githubusercontent.com/96024933/174698288-6c8a2dc9-ecd3-49f0-b943-22bd92dcb5d9.gif)
 
 ## 일반 회원가입
-
+![회원가입](https://user-images.githubusercontent.com/69231817/174713677-dd91bb86-7c0f-44cd-b5b0-7ba64d39ab1e.gif)
 
 ## 일반 로그인 로그아웃
 ![자체로그인](https://user-images.githubusercontent.com/96024933/174698358-4d0f55da-01aa-45d5-a8e0-235f8525d27b.gif)
