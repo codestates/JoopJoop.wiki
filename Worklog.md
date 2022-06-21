@@ -21,5 +21,5 @@
 <summary>박민혁</summary>
 <a href=https://github.com/L9628><img src=https://img.shields.io/badge/Github-L9628-181717?style=for-the-badge&logo=GitHub/></a>
 <br>📈  Position : Back-End
-<br>🔑 Stack : Node.js, Express, Mongo DB, MongoDB Atlas, Mongoose, Multer, JWT, Google OAuth, Kakao OAuth, Passport, AWS(S3, EC2, ACM, CloudFront, ELB)
+<br>🔑 Stack : Node.js, Express, Mongo DB, MongoDB Atlas, Mongoose, Multer, JWT, Google OAuth, Kakao OAuth, Passport, AWS(S3, EC2, ACM, Route53, CloudFront, ELB)
 <br>
