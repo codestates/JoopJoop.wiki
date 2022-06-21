@@ -1,5 +1,5 @@
 # Architecture
-추후 추가 예정
+![image](https://user-images.githubusercontent.com/96024933/174716050-43a6e048-9132-4537-a9c7-54d7b9955347.png)
 
 # Common
 
