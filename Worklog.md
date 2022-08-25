@@ -14,7 +14,7 @@
 <br>🔑  Stack : JavaScript, CSS, React, Redux , Tailwind CSS, React-Hook-Form
 <br><br>
 <summary>이정윤</summary>
-<a href=https://github.com/lasags><img src=https://img.shields.io/badge/Github-lasags-181717?style=for-the-badge&logo=GitHub/></a>
+<a href=https://github.com/ensillee><img src=https://img.shields.io/badge/Github-ensillee-181717?style=for-the-badge&logo=GitHub/></a>
 <br>📈  Position : Back-End
 <br>🔑 Stack : Node Js, Express, Mongo Db, MongoDB Atlas, Mongoose, Node Mailer, Crypto-Js, Bcrypt, JWT, AWS( S3, EC2, ACM, CloudFront, ELB )
 <br><br>
